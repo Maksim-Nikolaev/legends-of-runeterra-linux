@@ -4,11 +4,12 @@
 
 **[Download the latest release](../../releases/latest)** – unofficial, not affiliated with Riot Games, GloriousEggroll or Valve.
 
-| Launcher                           | Status                                       |
-| ---------------------------------- | -------------------------------------------- |
-| Bottles 67 (Flatpak)               | tested and works                             |
-| Heroic Games Launcher (Flatpak)    | tested and works                             |
-| Lutris, Steam, Steam Deck, umu-run | untested, [reports welcome](CONTRIBUTING.md) |
+| Launcher                        | Status                                       |
+| ------------------------------- | -------------------------------------------- |
+| Bottles 67 (Flatpak)            | tested and works                             |
+| Heroic Games Launcher (Flatpak) | tested and works                             |
+| Lutris                          | tested and works ([#1](../../issues/1))      |
+| Steam, Steam Deck, umu-run      | untested, [reports welcome](CONTRIBUTING.md) |
 
 Last tested: 2026-11-17 with Riot Client 143.0.5.5260, in an existing and in a new prefix.
 
@@ -43,13 +44,14 @@ Last tested: 2026-11-17 with Riot Client 143.0.5.5260, in an existing and in a n
    tar -xzf ~/Downloads/GE-Proton9-27-LoR2.tar.gz -C <folder>
    ```
    
-   | Launcher                                         | Folder                                                                |
-   | ------------------------------------------------ | --------------------------------------------------------------------- |
-   | Bottles (Flatpak)                                | `~/.var/app/com.usebottles.bottles/data/bottles/runners/`             |
-   | Heroic (Flatpak)                                 | `~/.var/app/com.heroicgameslauncher.hgl/config/heroic/tools/proton/`  |
-   | Heroic (native)                                  | `~/.config/heroic/tools/proton/`                                      |
-   | Steam (native); Lutris looks here too (untested) | `~/.steam/root/compatibilitytools.d/`                                 |
-   | Steam (Flatpak)                                  | `~/.var/app/com.valvesoftware.Steam/data/Steam/compatibilitytools.d/` |
+   | Launcher                                | Folder                                                                |
+   | --------------------------------------- | --------------------------------------------------------------------- |
+   | Bottles (Flatpak)                       | `~/.var/app/com.usebottles.bottles/data/bottles/runners/`             |
+   | Heroic (Flatpak)                        | `~/.var/app/com.heroicgameslauncher.hgl/config/heroic/tools/proton/`  |
+   | Heroic (native)                         | `~/.config/heroic/tools/proton/`                                      |
+   | Steam (native); Lutris looks here too   | `~/.steam/root/compatibilitytools.d/`                                 |
+   | Steam (Snap); Lutris looks here too     | `/snap/steam/common/.steam/root/compatibilitytools.d/`                |
+   | Steam (Flatpak)                         | `~/.var/app/com.valvesoftware.Steam/data/Steam/compatibilitytools.d/` |
 
 3. Select `GE-Proton9-27-LoR2` as the Proton / Wine version for Legends of Runeterra (see below).
 
